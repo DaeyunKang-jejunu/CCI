@@ -2,7 +2,7 @@
 Memory system simulator 
 -----------------------------------------------------------
 Version		: 0.1
-Contact		: lnhthien@stu.jejunu.ac.kr, jaeyoung.hur@jejunu.ac.kr
+Contact		: rkdeodbs78@naver.com, lnhthien@stu.jejunu.ac.kr, jaeyoung.hur@jejunu.ac.kr
 Date		: 24 March 2025 
 -----------------------------------------------------------
 
